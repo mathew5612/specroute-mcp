@@ -1,0 +1,31 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ru.specroute/pumps",
+  "title": "Specroute — Industrial 50 Hz Pump Selection",
+  "description": "Hydraulic selection for 26,800+ 50 Hz industrial pumps by H(Q) curves, NPSHr, and analogs.",
+  "version": "1.0.1",
+  "websiteUrl": "https://specroute.ru",
+  "repository": {
+    "url": "https://github.com/mathew5612/specroute-mcp",
+    "source": "github",
+    "id": "1506274593"
+  },
+  "icons": [
+    {
+      "src": "https://specroute.ru/apple-touch-icon.png",
+      "mimeType": "image/png",
+      "sizes": ["180x180"]
+    },
+    {
+      "src": "https://specroute.ru/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://specroute.ru/mcp"
+    }
+  ]
+}
