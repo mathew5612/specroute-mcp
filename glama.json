@@ -1,0 +1,25 @@
+{
+  "$schema": "https://glama.ai/mcp/schemas/server.json",
+  "maintainers": ["mathew5612"],
+  "name": "Specroute — Industrial Pump Selection MCP (50 & 60 Hz)",
+  "description": "Hydraulic selection engine for 38,900+ 50 Hz (EU/CIS) and 60 Hz (US) industrial pumps across 12 brands: H(Q) curve matching, operating range checks, cross-brand analog matching, and A4 PDF/HTML datasheets.",
+  "type": "mcp_server",
+  "status": "stable",
+  "homepage": "https://specroute.ru",
+  "documentation": "https://specroute.ru/en/agents",
+  "repository": "https://github.com/mathew5612/specroute-mcp",
+  "endpoint": "https://specroute.ru/mcp",
+  "transport": ["streamable-http"],
+  "tools": 4,
+  "keywords": [
+    "pumps",
+    "hydraulics",
+    "industrial-engineering",
+    "hvac",
+    "pump-selection",
+    "pump-analogs",
+    "50hz",
+    "60hz",
+    "mcp-server"
+  ]
+}

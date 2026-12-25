@@ -1,9 +1,9 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "ru.specroute/pumps",
-  "title": "Specroute — Industrial 50 Hz Pump Selection",
-  "description": "Hydraulic selection for 26,800+ 50 Hz industrial pumps by H(Q) curves, NPSHr, and analogs.",
-  "version": "1.0.1",
+  "title": "Specroute — Industrial Pump Selection (50 & 60 Hz)",
+  "description": "50/60 Hz hydraulic pump selector: 38,900+ models, 12 brands, H(Q) curves, NPSHr & analogs.",
+  "version": "1.1.0",
   "websiteUrl": "https://specroute.ru",
   "repository": {
     "url": "https://github.com/mathew5612/specroute-mcp",
